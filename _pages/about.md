@@ -20,4 +20,6 @@ I am a third-year Ph.D. student at [the Chinese University of Hong Kong, Shenzhe
 
 My research interests include **full-duplex multimodal interaction**, **efficient neural audio coding**, and **text-to-speech synthesis**. I am one of the main contributors and leaders of the open-source [Amphion](https://github.com/open-mmlab/Amphion) toolkit. My recent work includes [FlexiSLM](https://arxiv.org/abs/2606.31247), a spoken language model with dynamic and controllable frame rates, as well as DualCodec and FlexiCodec for low-frame-rate speech generation.
 
+Previously, I have conducted research projects in ByteDance, Microsoft Research and Baidu.
+
 **I am open to internship and full-time opportunities in 2027–2028, with a planned graduation in 2028.** Feel free to reach out by email.
