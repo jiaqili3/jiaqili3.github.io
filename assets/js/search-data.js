@@ -54,7 +54,7 @@ ninja.data = [{
           title: 'I presented our new paper, Investigating neural audio codecs for speech language model-based...',
           description: "",
           section: "News",},{id: "news-we-released-the-amphion-v0-2-technical-report-summarizing-our-development-of-amphion-in-2024",
-          title: 'We released the Amphion v0.2 technical report, summarizing our development of Amphion in...',
+          title: 'We released the Amphion v0.2 technical report , summarizing our development of Amphion...',
           description: "",
           section: "News",},{id: "news-our-dualcodec-paper-was-accepted-to-interspeech-2025",
           title: 'Our DualCodec paper was accepted to InterSpeech 2025!',
