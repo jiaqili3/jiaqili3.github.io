@@ -65,6 +65,9 @@ ninja.data = [{
           section: "News",},{id: "news-our-flexislm-paper-was-accepted-to-emnlp-2026-main-conference",
           title: 'Our FlexiSLM paper was accepted to EMNLP 2026 Main Conference!',
           description: "",
+          section: "News",},{id: "news-i-presented-our-flexislm-paper-at-emnlp-2026-in-budapest-hungary",
+          title: 'I presented our FlexiSLM paper at EMNLP 2026 in Budapest, Hungary.',
+          description: "",
           section: "News",},{
         id: 'social-email',
         title: 'email',
