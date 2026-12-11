@@ -68,6 +68,9 @@ ninja.data = [{
           section: "News",},{id: "news-i-presented-our-flexislm-paper-at-emnlp-2026-in-budapest-hungary",
           title: 'I presented our FlexiSLM paper at EMNLP 2026 in Budapest, Hungary.',
           description: "",
+          section: "News",},{id: "news-we-released-amphionlive-an-open-source-full-duplex-voice-agent-that-listens-while-it-speaks-and-lets-you-interrupt-or-steer-ongoing-tasks-technical-report-live-demo",
+          title: 'We released AmphionLive , an open-source full-duplex voice agent that listens while it...',
+          description: "",
           section: "News",},{
         id: 'social-email',
         title: 'email',
