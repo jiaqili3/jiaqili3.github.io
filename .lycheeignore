@@ -1,2 +1,4 @@
 linkedin.com
 reddit.com
+# Official school homepage verified live; GitHub-hosted link checks time out.
+^https://sds\.cuhk\.edu\.cn/en/?$
