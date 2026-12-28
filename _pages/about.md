@@ -18,7 +18,7 @@ social: true # includes social icons at the bottom of the page
 
 I am a third-year Ph.D. student at the [School of Data Science](https://sds.cuhk.edu.cn/en) at the Chinese University of Hong Kong, Shenzhen (CUHK-Shenzhen), supervised by Professor [Zhizheng Wu](https://drwuz.com/). Before that, I received B.S. degree at CUHK-Shenzhen.
 
-My research interests include **full-duplex multimodal interaction**, **efficient neural audio coding**, and **text-to-speech synthesis**. I am one of the main contributors and leaders of the open-source [Amphion](https://github.com/open-mmlab/Amphion) toolkit. My recent work includes [FlexiSLM](https://arxiv.org/abs/2606.31247), a spoken language model with dynamic and controllable frame rates, as well as DualCodec and FlexiCodec for low-frame-rate speech generation.
+My research interests include **full-duplex multimodal interaction**, **efficient neural audio coding**, and **text-to-speech synthesis**. I am one of the main contributors and leaders of the open-source [Amphion](https://github.com/open-mmlab/Amphion) toolkit. My recent work includes [AmphionLive](https://arxiv.org/abs/2612.13684), an open-source full-duplex voice interaction agent, as well as DualCodec and FlexiCodec for low-frame-rate speech generation.
 
 Previously, I have conducted research projects in ByteDance, Microsoft Research and Baidu.
 
