@@ -21,7 +21,10 @@
           {% endif %}
         </a>
       {% elsif site.enable_navbar_social %}
-        <div class="navbar-social-links">{% include social.liquid text_links=true %}</div>
+        <div class="navbar-social-links">
+          {% include social.liquid text_links=true %}
+          <a href="https://www.linkedin.com/in/jiaqi-li-a94049286" title="LinkedIn">LinkedIn</a>
+        </div>
       {% endif %}
       <!-- Navbar Toggle -->
       <button
