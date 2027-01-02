@@ -23,6 +23,13 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/repositories/";
           },
+        },{id: "nav-blog",
+          title: "Blog",
+          description: "",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/blog/";
+          },
         },{id: "internship-1",
           title: '1',
           description: "Zero-Shot TTS with Neural Audio Codecs",
@@ -70,6 +77,9 @@ ninja.data = [{
           description: "",
           section: "News",},{id: "news-we-released-amphionlive-an-open-source-full-duplex-voice-agent-that-listens-while-it-speaks-and-lets-you-interrupt-or-steer-ongoing-tasks-technical-report-live-demo",
           title: 'We released AmphionLive , an open-source full-duplex voice agent that listens while it...',
+          description: "",
+          section: "News",},{id: "news-i-put-together-jiaqi-s-2026-gallery-with-16-photos-and-a-recording-from-my-first-year-learning-piano",
+          title: 'I put together Jiaqi’s 2026 Gallery with 16 photos and a recording from...',
           description: "",
           section: "News",},{
         id: 'social-email',
