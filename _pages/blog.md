@@ -1,11 +1,14 @@
 ---
 layout: default
 permalink: /blog/
-title: blog
-nav: false # change to true to enable
-nav_order: 1
+title: Blog
+nav: true
+nav_order: 5
+nav_url: https://blog.jiaqili3.com/
+redirect: https://blog.jiaqili3.com/
+redirect_delay: 0
 pagination:
-  enabled: true
+  enabled: false
   collection: posts
   permalink: /page/:num/
   per_page: 5

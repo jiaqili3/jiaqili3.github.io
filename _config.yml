@@ -361,6 +361,8 @@ external_links:
   rel: external nofollow noopener
   target: _blank
   exclude:
+    - "https://index\\.jiaqili3\\.com/"
+    - "https://blog\\.jiaqili3\\.com/"
 
 # -----------------------------------------------------------------------------
 # Responsive WebP Images
