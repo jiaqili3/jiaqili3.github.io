@@ -362,7 +362,7 @@ external_links:
   target: _blank
   exclude:
     - "https://index\\.jiaqili3\\.com/"
-    - "https://blog\\.jiaqili3\\.com/"
+    - "https://blog\\.jiaqili3\\.com/(posts/2026-gallery/)?"
 
 # -----------------------------------------------------------------------------
 # Responsive WebP Images
